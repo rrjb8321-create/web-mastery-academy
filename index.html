@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Web Mastery Academy | أكاديمية إتقان الويب</title>
+  <meta name="description" content="أكاديمية تفاعلية لتعلم HTML وCSS وJavaScript من الصفر">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@400;500;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="index.css">
+</head>
+<body>
+  <div class="app" id="app">
+    <aside class="sidebar" id="sidebar" aria-label="القائمة الجانبية">
+      <a class="brand" href="#dashboard">
+        <span class="brand-logo" dir="ltr">&lt;/&gt;</span>
+        <span class="brand-text"><b dir="ltr">Web Mastery</b><small>أكاديمية إتقان الويب</small></span>
+      </a>
+      <nav class="nav" id="nav">
+        <a href="#dashboard" data-route="dashboard"><i>🏠</i> لوحة التحكم</a>
+        <a href="#map" data-route="map"><i>🗺️</i> خريطة الرحلة</a>
+        <a href="#lessons" data-route="lessons"><i>📚</i> الدروس</a>
+        <a href="#editor" data-route="editor"><i>💻</i> المحرر التفاعلي</a>
+        <a href="#projects" data-route="projects"><i>🚀</i> المشاريع</a>
+        <a href="#quizzes" data-route="quizzes"><i>📝</i> الاختبارات</a>
+        <a href="#achievements" data-route="achievements"><i>🏆</i> الإنجازات</a>
+        <a href="#settings" data-route="settings"><i>⚙️</i> الإعدادات</a>
+      </nav>
+      <div class="side-card">
+        <div class="side-level" id="sideLevel"></div>
+        <div class="bar"><span id="sideBar"></span></div>
+        <small id="sideXp"></small>
+      </div>
+    </aside>
+
+    <div class="main-wrap">
+      <header class="topbar">
+        <button class="icon-btn menu-btn" id="menuBtn" aria-label="القائمة">☰</button>
+        <div class="top-title" id="topTitle">لوحة التحكم</div>
+        <div class="top-stats">
+          <span class="chip" id="chipStreak" title="سلسلة أيام التعلم">🔥 0</span>
+          <span class="chip" id="chipXp" title="نقاط الخبرة">⭐ 0 XP</span>
+        </div>
+        <button class="icon-btn" id="themeBtn" aria-label="تبديل الوضع الداكن والفاتح" title="الوضع الداكن / الفاتح">🌙</button>
+        <button class="btn primary tutor-open" id="tutorBtn">🤖 المدرس</button>
+      </header>
+      <main id="view" class="view" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <aside class="tutor" id="tutor" aria-label="المدرس الذكي" hidden>
+    <div class="tutor-head">
+      <b>🤖 المدرس الذكي</b>
+      <button class="icon-btn" id="tutorClose" aria-label="إغلاق">✕</button>
+    </div>
+    <div class="tutor-msgs" id="tutorMsgs" aria-live="polite"></div>
+    <div class="tutor-quick" id="tutorQuick"></div>
+    <form class="tutor-form" id="tutorForm">
+      <input id="tutorInput" type="text" placeholder="اسأل أي سؤال عن HTML أو CSS أو JavaScript..." autocomplete="off">
+      <button class="btn primary" type="submit">إرسال</button>
+    </form>
+  </aside>
+
+  <div class="toast-box" id="toasts" aria-live="polite"></div>
+  <div class="overlay" id="overlay" hidden></div>
+
+  <script src="index.js"></script>
+</body>
+</html>
